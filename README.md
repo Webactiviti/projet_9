@@ -1,22 +1,6 @@
 # Modélisez une infrastructure dans le cloud
 
 
-## ⚙️ Configuration des variables d'environnement (`.env`)
-
-Pour des raisons de sécurité, les identifiants de connexion et mots de passe ne sont pas inclus en dur dans le code source ni versionnés sur GitHub. 
-
-Après avoir cloné le projet, vous devez **créer un fichier `.env` à la racine du projet**.
-
-###  Création du fichier `.env`
-
-Exécutez la commande suivante dans votre terminal à la racine du projet :
-
-```bash
-cp .env.example .env
-
-```
-
-
 ## 🚀 Prérequis
 
 Avant de commencer, assure-toi d'avoir installé sur ta machine :
@@ -31,6 +15,22 @@ Avant de commencer, assure-toi d'avoir installé sur ta machine :
 ```bash
 git clone [https://github.com/webactiviti/projet_9.git](https://github.com/Webactiviti/projet_9.git)
 cd projet_9
+```
+
+
+## ⚙️ Configuration des variables d'environnement (`.env`)
+
+Pour des raisons de sécurité, les identifiants de connexion et mots de passe ne sont pas inclus en dur dans le code source ni versionnés sur GitHub. 
+
+Après avoir cloné le projet, vous devez **créer un fichier `.env` à la racine du projet**.
+
+###  Création du fichier `.env`
+
+Exécutez la commande suivante dans votre terminal à la racine du projet :
+
+```bash
+cp .env.example .env
+
 ```
 
 
