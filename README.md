@@ -58,8 +58,12 @@ docker run -d \
   phpmyadmin/phpmyadmin
 
 
+# Lancement de gestion de tickets par spark
+uv run spark_tickets.py
 
+# Lancement du générateur de tickets
 
+uv run producer_tickets.py 
 
 
 
