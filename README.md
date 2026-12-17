@@ -35,7 +35,7 @@ cp .env.example .env
 
 
 
-1. Etape création REDPANDA
+# 1. Etape création REDPANDA
 ### Redpanda (Broker de streaming compatible Kafka) Construction de l'image personnalisée et démarrage du conteneur sur le réseau 'data-net' (ports 9092 pour Kafka et 9644 pour l'API Admin/métriques).
 
 docker build -t mon-redpanda ./redpanda
@@ -51,7 +51,7 @@ docker run -d \
   -e KAFKA_BROKERS=redpanda:29092 \
   docker.redpanda.com/redpandadata/console:v3.15.0
 
-2. Etape création BDD MYSQL
+# 2. Etape création BDD MYSQL
 ### MySQL (Base de données relationnelle) Construction de l'image et lancement du serveur avec variables d'environnement, exposition du port 3306 .
 
 docker build -t mon-mysql ./mysql
@@ -69,7 +69,7 @@ docker run -d \
   phpmyadmin/phpmyadmin
 
 
-3. Etape création SPARK
+# 3. Etape création SPARK
 ### Apache Spark (Moteur de traitement de données). Construction de l'image et démarrage du conteneur Spark (ports 8081 pour l'UI Master et 4040 pour l'UI d'exécution/application).
 
 docker build -t mon-spark ./spark
@@ -80,7 +80,7 @@ docker run -d --name spark --network data-net -p 8081:8080 -p 4040:4040 mon-spar
 
 docker exec -d spark /opt/spark/sbin/start-master.sh
 
-4. Etape mise en service gestion tickets et génération
+# 4. Etape mise en service gestion tickets et génération
 
 
 ## Lancement de gestion de tickets par spark
@@ -137,5 +137,8 @@ projet_9
 ├── spark
 │   └── Dockerfile               # Image docker spark
 └── output                       # Répertoire de sortie des fichiers Spark en JSON
-
+└── spark_tickets.py             # Gestion tickets avec pySpark
+└── producer_tickets.py          # Générateur de tickets
+└── README.md                    # Documentation du projet
+└── pyproject.toml
 ```
