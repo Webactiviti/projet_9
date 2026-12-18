@@ -90,6 +90,9 @@ uv run spark_tickets.py
 
 uv run producer_tickets.py 
 
+## Génération des rapports
+
+uv run generate_report.py
 
 ## Graphe pipeline 
 
@@ -140,5 +143,6 @@ projet_9
 └── spark_tickets.py             # Gestion tickets avec pySpark
 └── producer_tickets.py          # Générateur de tickets
 └── README.md                    # Documentation du projet
-└── pyproject.toml
+└── pyproject.toml               # librairies du projet
+└── generate_report.py           # Génération des rapport des fichiers JSON présent dans output
 ```
